@@ -1,0 +1,24 @@
+.maindiv button {
+    width: 80px;
+    height: 80px;
+    border-radius: 80px;
+    
+}
+.maindiv{
+    text-align: center;
+    margin-top: -100px;
+    background-color:white;
+}
+h1{
+    text-align: center;
+    background-color: black;
+}
+.container{
+    display: flex;
+    justify-content: center;
+    margin-top: 10%;
+}
+.card{
+    height: 22rem;
+    width:30rem;
+}
